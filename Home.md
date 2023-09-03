@@ -3,7 +3,7 @@
 
 ### [Quick-Start](Quickstart)
 
-### [QmlBrowser JavaScript API](JsApi)
+### [QmlBrowser JavaScript API](JS-Api)
 
 ### [Styling in QML](Styling)
 
