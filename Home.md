@@ -1,7 +1,7 @@
 # QmlBrowser wiki!
 
 
-### [Quick-Start](quick-start.md)
+### [Quick-Start](Quick-start.md)
 
 ### [QmlBrowser JavaScript API](js-api.md)
 
