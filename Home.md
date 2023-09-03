@@ -1,11 +1,11 @@
 # QmlBrowser wiki!
 
 
-### [Quick-Start](Quickstart.md)
+### [Quick-Start](Quickstart)
 
-### [QmlBrowser JavaScript API](js-api.md)
+### [QmlBrowser JavaScript API](JsApi)
 
-### [Styling in QML](styling.md)
+### [Styling in QML](Styling)
 
 
 
