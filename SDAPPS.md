@@ -8,7 +8,7 @@ It's mind no server needed to work this application with Web3 decentralized netw
 
 QML application can be installed locally directly from the Git repository.
 
-<isn>To start installation process just enter git repository url with .git extension at the end.</isn>
+<ins>To start installation process just enter git repository url with .git extension at the end.</ins>
 
 If no .git extension provided in git repository url you can force install SDAPPS from context menu.
 
