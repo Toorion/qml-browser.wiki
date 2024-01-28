@@ -1,8 +1,10 @@
 # SDAPPS
 
-## Installing
-
 SDAPPS is the Serverless Decentralized Application
+
+It's mind no server needed to work this application with Web3 decentralized network
+
+## Installing
 
 QML application can be installed locally directly from the Git repository.
 
