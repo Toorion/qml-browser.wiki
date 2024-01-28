@@ -7,7 +7,7 @@
 
 ### [Styling in QML](Styling)
 
-### Advanced 3D Configuration](3D-Config)
+### [Advanced 3D Configuration](3D-Config)
 
 
 
